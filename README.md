@@ -1,8 +1,4 @@
-<<<<<<< HEAD
 # ny-monitor
-Application graphique pour superviser les ressources d'un système Ubuntu, écrite en Python avec GTK4, Cairo et psutil.
-=======
-# Moniteur Ubuntu
 
 Application graphique pour superviser les ressources d'un système Ubuntu, écrite en Python avec GTK4, Cairo et psutil.
 
@@ -47,11 +43,3 @@ Téléchargez ou clonez ce dépôt, puis, depuis le dossier du projet :
 ```bash
 python3 main.py
 ```
-
-
-## Feuille de route
-
-- [ ] Onglet de configuration (swap, `swappiness`, journaux, services)
-- [ ] Nettoyage guidé des caches avec aperçu
-- [ ] Paquet `.deb` et lanceur dans le menu des applications
->>>>>>> origin/master
